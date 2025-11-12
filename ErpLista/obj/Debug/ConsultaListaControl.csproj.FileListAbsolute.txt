@@ -1,0 +1,59 @@
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe.config
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.pdb
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.AssemblyReference.cache
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.SuggestedBindingRedirects.cache
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.frmBusquedaAccionista.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaGeneral.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaInterbancaria.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaLista.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaOficios.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaRTS.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmCargaCsv.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmMenuPrincipal.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ErpLista.Loading.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.Properties.Resources.resources
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.GenerateResource.cache
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.CoreCompileInputs.cache
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.exe
+C:\Users\marlon_jimenez\source\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.pdb
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe.config
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.pdb
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.AssemblyReference.cache
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.SuggestedBindingRedirects.cache
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.frmBusquedaAccionista.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaGeneral.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaInterbancaria.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaLista.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaOficios.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaRTS.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmCargaCsv.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.frmMenuPrincipal.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ErpLista.Loading.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.Properties.Resources.resources
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.GenerateResource.cache
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.CoreCompileInputs.cache
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.exe
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.pdb
+C:\Users\marlon_jimenez\OneDrive - Banco de los Trabajadores (bantrab)\repos\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.frmBusquedaFamiliaresVinculados.resources
+C:\Local\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe.config
+C:\Local\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.exe
+C:\Local\ErpLista\ErpLista\bin\Debug\ConsultaListaControl.pdb
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.AssemblyReference.cache
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.exe.config
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.frmBusquedaAccionista.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.frmBusquedaFamiliaresVinculados.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaGeneral.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaInterbancaria.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaLista.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaOficios.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmBusquedaRTS.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmCargaCsv.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.frmMenuPrincipal.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ErpLista.Loading.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.Properties.Resources.resources
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.GenerateResource.cache
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.csproj.CoreCompileInputs.cache
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.exe
+C:\Local\ErpLista\ErpLista\obj\Debug\ConsultaListaControl.pdb
